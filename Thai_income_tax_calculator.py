@@ -28,25 +28,25 @@ if net_income < 150000:
     print("There's no income tax")
 elif 150001 < net_income < 300000:
     print("Your tax base is 5%")
-    print (f"Your income tax is {net_income * 0.05:,.2f}")
+    print (f"Your income tax is {(net_income - 150000) * 0.05:,.2f}")
 elif 300001 < net_income < 500000:
     print("Your tax base is 10%")
-    print(f"Your income tax is {net_income * 0.1:,.2f}")
+    print(f"Your income tax is {(net_income - 300000) * 0.1:,.2f}")
 elif 500001 < net_income <750000:
     print("Your tax base is 15%")
-    print(f"Your income tax is {net_income * 0.15:,.2f}")
+    print(f"Your income tax is {(net_income - 500000) * 0.15:,.2f}")
 elif 750001 < net_income < 1000000:
     print("Your tax base is 20%")
-    print(f"Your income tax is {net_income * 0.20:,.2f}")
+    print(f"Your income tax is {(net_income - 750000) * 0.20:,.2f}")
 elif 1000000 < net_income < 2000000:
     print("Your tax base is 25%")
-    print(f"Your income tax is {net_income * 0.25:,.2f}")
+    print(f"Your income tax is {(net_income - 1000000) * 0.25:,.2f}")
 elif 2000001 < net_income < 5000000:
     print("Your tax base is 30%")
-    print(f"Your income tax is {net_income * 0.30:,.2f}")
+    print(f"Your income tax is {(net_income - 2000000) * 0.30:,.2f}")
 else:
     print("Your tax base is 35%")
-    print(f"Your income tax is {net_income * 0.35:,.2f}")
+    print(f"Your income tax is {(net_income - 5000000) * 0.35:,.2f}")
 
 print(f"Your net income is {net_income:,.2f}")
 print(f"Your total deduction is {total_deduction:,.2f}")
