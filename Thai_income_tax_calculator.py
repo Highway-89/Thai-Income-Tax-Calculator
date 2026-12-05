@@ -15,13 +15,13 @@ else:
     personal_expense = income / 2
 
 personal_deduction = 60000
-
+#Social Security based on Thai law.
 SSO = 0
 if income < 204000:
     SSO = 0
 else:
     SSO = 12 * 875
-
+#To calculate progressive tax, the amount to use should be the net income minus previous tax base, not the amount after the deduction.
 total_deduction = personal_expense + personal_deduction + SSO
 net_income = income - total_deduction
 if net_income < 150000:
@@ -47,7 +47,7 @@ elif 2000001 < net_income < 5000000:
 else:
     print("Your tax base is 35%")
     print(f"Your income tax is {(net_income - 5000000) * 0.35:,.2f}")
-
+#This infomation is for manually calculation to recalculate and recheck if the code is calculate right.
 print(f"Your net income is {net_income:,.2f}")
 print(f"Your total deduction is {total_deduction:,.2f}")
 print(f"Your personal expense is {personal_expense:,.2f}")
